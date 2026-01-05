@@ -1,0 +1,94 @@
+*{
+  margin: 0;
+  padding: 0;
+  font-family: 'Montserrat', sans-serif;
+}
+
+body{
+  width: 100%;
+  height: 100vh;
+  background-color: rgb(1, 3, 19);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+
+
+main section{
+  width: 600px;
+  height: 400px;
+  background:linear-gradient(45deg, rgb(27, 15, 47) , rgb(47, 0, 70)) ;
+  padding: 50px;
+  border-radius: 10px;
+
+}
+
+form{
+  display: flex;
+  flex-direction: column;
+}
+
+header h2{
+  color: #fff;
+  font-size: 30px; 
+  border-bottom: 2px solid blueviolet;
+  padding-bottom: 15px;
+  display: inline-block;
+  margin-bottom: 20px;
+  background: linear-gradient(45deg, rgb(174, 81, 255), rgb(247, 0, 255));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+form h2{
+  color: #fff;
+  margin-bottom: 10px;
+}
+
+textarea{
+  resize: none;
+  padding: 10px;
+  font-size: 16px;
+  height: 140px;
+  border: none;
+  outline: none;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+ form label{
+  color: #fff;
+  font-size: 16px;
+  margin-bottom: 6px;
+ }
+
+ select{
+  font-size: 16px;
+  padding: 8px;
+  border: none;
+  border-radius: 10px;
+  height: 45px;
+  outline: none;
+  margin-bottom: 15px;
+ }
+
+ input[type="submit"]{
+  font-size: 16px;
+  height: 45px;
+  padding: 8px;
+  cursor: pointer;
+  font-weight:600;
+  background: linear-gradient(45deg, rgb(43, 0, 79),rgb(84, 0, 152),rgb(91, 0, 166),rgb(43, 0, 79));
+  background-size: 300% 100%;
+  border: none;
+  outline: none;
+  color: #fff;
+  border-radius: 10px;
+  box-shadow: 4px 4px 8px 4px rgba(102, 0, 198, 0.235);
+  transition:all 0.3s ease-in-out;
+ }
+
+ input[type="submit"]:hover{
+  background-position: 100% 0;
+ }
+
